@@ -1,0 +1,16 @@
+Background music sources
+Policy: local sound library; tracks are pre-selected by the user; no local fallback generation
+Provider used: local_library
+
+Tracks:
+- music/1.mp3: local_library; user-provided; Content ID: unverified; 
+- music/2.mp3: local_library; user-provided; Content ID: unverified; 
+- music/3.mp3: local_library; user-provided; Content ID: unverified; 
+- music/4.mp3: local_library; user-provided; Content ID: unverified; 
+- music/5.mp3: local_library; user-provided; Content ID: unverified; 
+- music/6.mp3: local_library; user-provided; Content ID: unverified; 
+- music/7.mp3: local_library; user-provided; Content ID: unverified; 
+- music/8.mp3: local_library; user-provided; Content ID: unverified; 
+
+If no tracks are listed above, the final render continues without background music.
+Short tracks are looped; long tracks are trimmed by the final ffmpeg mixer.

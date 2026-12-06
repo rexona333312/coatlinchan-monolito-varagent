@@ -1,0 +1,2541 @@
+{
+  "audioDuration": 1336.87,
+  "theme": "Documental histórico de investigación sobre el traslado en 1964 del monolito de Coatlinchan a Ciudad de México y la disputa entre la memoria del pueblo y la versión oficial.",
+  "chapters": [
+    {
+      "id": "w1_chapter_1",
+      "summary": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+    },
+    {
+      "id": "w1_chapter_2",
+      "summary": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+    },
+    {
+      "id": "w1_chapter_3",
+      "summary": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+    },
+    {
+      "id": "w1_chapter_4",
+      "summary": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+    },
+    {
+      "id": "w1_chapter_5",
+      "summary": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+    },
+    {
+      "id": "w1_chapter_6",
+      "summary": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+    },
+    {
+      "id": "w1_chapter_7",
+      "summary": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+    },
+    {
+      "id": "w1_chapter_8",
+      "summary": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+    },
+    {
+      "id": "w1_chapter_9",
+      "summary": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+    },
+    {
+      "id": "w1_chapter_10",
+      "summary": "En Coatlinchan y Ciudad de México, México, entre 1964 y el presente, la ley, la memoria comunitaria y la ausencia de la piedra abren la pregunta final sobre quién decide."
+    },
+    {
+      "id": "w2_chapter_1",
+      "summary": "En Coatlinchan, Estado de México, en 1964, la decisión de trasladar la piedra se resume en las voluntades del presidente, el arquitecto, la asamblea y el batallón."
+    },
+    {
+      "id": "w2_chapter_2",
+      "summary": "En Coatlinchan y desde la interpretación del antropólogo David Lorente Fernández, se contraponen las obras prometidas por el Estado mexicano y la vivencia local del despojo."
+    },
+    {
+      "id": "w2_chapter_3",
+      "summary": "En Coatlinchan, Estado de México, entre 2005 y 2007, los vecinos obtienen una réplica de concreto, la consagran para la lluvia y levantan doce pequeñas réplicas en la entrada."
+    },
+    {
+      "id": "w2_chapter_4",
+      "summary": "En el Coatlinchan actual, Estado de México, la cañada transformada, la plaza y los documentos enfrentan la memoria del pueblo con el acta de 1963 y la placa de Reforma."
+    }
+  ],
+  "clips": [
+    {
+      "id": 1,
+      "file": "1.mp4",
+      "startTime": 0.0,
+      "endTime": 3.54,
+      "reason": "Presenta el hallazgo del monolito en las estribaciones del pueblo.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Slow dolly push toward villagers of San Miguel Coatlinchan in 1964, arms crossed before ref1.png lying on its back in the dry Santa Clara ravine; children sit naturally on the stone, scrub shifts in a pale breeze. Colour reconstruction, documentary realism, no archival grain, no text, no watermark. NEGATIVE: fake archive, readable text, glowing stone, single hero face, static shot.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 2,
+      "file": "2.mp4",
+      "startTime": 3.54,
+      "endTime": 7.0,
+      "reason": "Aísla a Coatlinchan y a sus habitantes como sujetos de la historia.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "Colour documentary footage of San Miguel Coatlinchan in the Texcoco valley, State of Mexico, with the village church, surrounding dry slopes, and everyday residents in the present day. A wide establishing view that identifies the settlement rather than a generic Mexican village.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 3,
+      "file": "3.mp4",
+      "startTime": 7.0,
+      "endTime": 11.6,
+      "reason": "Cierra la afirmación de la placa sobre una donación generosa al museo.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Macro slider across raised bronze plaque letters beside the Reforma fountain, all lettering shallow-focused and unreadable. HARD CUT TO SHOT 2 Lateral slider along several crossed arms and dark striped rebozos in the 1964 ravine. Natural colour, no fake archive, no text, no watermark. NEGATIVE: legible plaque, captions, black-and-white reconstruction.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 4,
+      "file": "4.mp4",
+      "startTime": 11.6,
+      "endTime": 15.4,
+      "reason": "Introduce la placa de bronce como la fuente de la versión oficial.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "The bronze dedication plaque beside the fountain outside Mexico City's Museo Nacional de Antropología, photographed close enough to recognize its material and setting but not to read every inscription. Fountain water and passing visitors establish the exterior location.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 5,
+      "file": "5.mp4",
+      "startTime": 15.4,
+      "endTime": 19.5,
+      "reason": "Desplaza la atención de la placa al gigante de piedra junto a la fuente.",
+      "chapter_id": "w1_chapter_1",
+      "source": "real_photo",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "The real Coatlinchan monolith standing in its fountain on Paseo de la Reforma, Mexico City, with the Museo Nacional de Antropología visible in the surrounding urban context. A view emphasizing its monumental height and the water at its base.",
+      "pass2_kind": "intent",
+      "real_meta": {
+        "archive": "brightdata",
+        "title": "PDF) A Monolith on the Street | Academia.eduAcademia.edu",
+        "license": "web (без лицензионных метаданных)",
+        "author": "",
+        "page_url": "https://www.google.com/goto?url=CAESdQHEIkXXzxDd5ZlfIMiXPirwHR-p43kZUZXwSk8cW-wlB2TFsZtbORe87OS_lQ2b1aooN5q3vXSVvhpH5-mjj0znThEHY8_GFpy77xHqEd8gLXJ2PAq1Wei019eKdYOygAo9BAZlOMcnKchGwpL0nwh2KmoJPA&gsessionid=BcUIZplqtOalQjnpzGP35hvXvx5JhVlhgULp-cnYHZmOinrvWDtR1w",
+        "credit_text": "Google Images (Bright Data)"
+      }
+    },
+    {
+      "id": 6,
+      "file": "6.mp4",
+      "startTime": 19.5,
+      "endTime": 23.66,
+      "reason": "Sitúa al Tláloc de Reforma frente al Museo Nacional de Antropología.",
+      "chapter_id": "w1_chapter_1",
+      "source": "real_photo",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "Exterior footage of the Museo Nacional de Antropología in Chapultepec, Mexico City, and the monumental stone fountain on Paseo de la Reforma outside it. Show ordinary pedestrians and traffic around the landmark.",
+      "pass2_kind": "intent",
+      "real_meta": {
+        "archive": "brightdata",
+        "title": "National Museum of Anthropology Tours - Book Now | ExpediaExpedia",
+        "license": "web (без лицензионных метаданных)",
+        "author": "",
+        "page_url": "https://www.google.com/goto?url=CAESlgEBxCJF195Q0R45RuM9L4GaUqlftio46MEBZRiOPWvaCD5TeU2rp7lpOfVQPSCU3eVMIabCGMj1bdESSyxyaImjv9P7QzCk--FW4vEjfT0Y3DdEz4w5qCa58jNn4CDs_ypdgLS8ZnI0rRliLKef0wCaYgpcOx509evMytuPVTq04bwiWdqHLZuLGoi3qOJk0Qs1bQpZi8U&gsessionid=BAsgxWEX_F-98DIw9qrXkv-gVBlWTdSJPhpZICHOh3cQqfCZ2Ct5mg",
+        "credit_text": "Google Images (Bright Data)"
+      }
+    },
+    {
+      "id": 7,
+      "file": "7.mp4",
+      "startTime": 23.66,
+      "endTime": 27.65,
+      "reason": "Abre el regreso al mismo pueblo y a la noche decisiva de febrero.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Walking-pace glide along a dirt street in San Miguel Coatlinchan at night, one bare bulb above a closed doorway and moonlit dust underfoot. SHOT 2 Hard cut to a slow push toward the whitewashed church tower beyond the rooftops. Colour reconstruction, restrained night realism, no readable signs, no watermark. NEGATIVE: fake archival grain, horror, violence, captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 8,
+      "file": "8.mp4",
+      "startTime": 27.65,
+      "endTime": 31.63,
+      "reason": "Completa la fecha histórica antes de revelar las campanas.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Tilt up from the quiet church atrium paving to the bell tower against a dark blue sky, a small lantern glow gathering below. SHOT 2 Hard cut to an over-the-shoulder slide behind anonymous villagers assembling at the atrium gate. Colour reconstruction, no named faces, no text, no watermark. NEGATIVE: riot, weapons raised, black-and-white archive.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 9,
+      "file": "9.mp4",
+      "startTime": 31.63,
+      "endTime": 35.96,
+      "reason": "Da a las campanas de San Miguel un plano propio como detonante.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "The bell tower of San Miguel Coatlinchan church at night, with its bells visibly swinging and a few villagers emerging from the atrium below. The setting must clearly read as a real Mexican village church, not a generic cathedral.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 10,
+      "file": "10.mp4",
+      "startTime": 35.96,
+      "endTime": 40.51,
+      "reason": "Presenta la salida de los vecinos del atrio con herramientas.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Over-the-shoulder slide behind anonymous 1964 villagers leaving the atrium with work tools resting on their shoulders, faces never held. SHOT 2 Hard cut to a close lateral move over lantern-lit hands tightening around wooden tool handles. Colour reconstruction, calm purposeful movement, no text. NEGATIVE: attack, fighting, raised machetes, blood, heroic poses.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 11,
+      "file": "11.mp4",
+      "startTime": 40.51,
+      "endTime": 45.03,
+      "reason": "Sigue la caminata nocturna hasta la barranca donde estaba la piedra.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Crane rise over a distant line of lanterns descending the scrubby ravine path. SHOT 2 Hard cut to a ground-level tracking shot beside dusty huaraches and work boots walking downhill. Colour reconstruction, moon and lantern light, no faces, no text. NEGATIVE: panic, horror, violence, glowing object.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 12,
+      "file": "12.mp4",
+      "startTime": 45.03,
+      "endTime": 48.87,
+      "reason": "Marca el brusco relevo entre la marcha vecinal y la llegada del ejército.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Slow push toward truck headlights entering a dirt street at cool dawn. SHOT 2 Hard cut to low tracking beside olive-uniform boots stepping down from a tailgate into dust. Colour reconstruction, anonymous backs only, no text, no watermark. NEGATIVE: aimed weapons, arrests, violence, military action spectacle.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 13,
+      "file": "13.mp4",
+      "startTime": 48.87,
+      "endTime": 53.45,
+      "reason": "Introduce el recuerdo de un vecino como testimonio de la ocupación.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Breathing drift across a closed wooden door and boot prints in dawn dust. SHOT 2 Hard cut to an over-the-shoulder slide past an anonymous elderly villager's back toward a quiet street corner. Colour reconstruction, no identifiable face, no text. NEGATIVE: interview setup, captions, violence.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 14,
+      "file": "14.mp4",
+      "startTime": 53.45,
+      "endTime": 56.11,
+      "reason": "Condensa la imagen de soldados en cada esquina.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "Locked-off frame as an anonymous soldier is seen only from behind at a street corner while a woman crosses the foreground carrying a bucket; a dog passes through the dust. Cool dawn reconstruction, no text, no watermark. NEGATIVE: guns aimed, arrest, fighting, static people, captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 15,
+      "file": "15.mp4",
+      "startTime": 56.11,
+      "endTime": 60.39,
+      "reason": "Enfrenta la palabra generosidad con el pueblo tomado por tropas.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "The actual bronze plaque beside the Tláloc fountain on Paseo de la Reforma, Mexico City, with the original monolith and museum vicinity visible in separate or wider contextual footage. The image should make the contrast between official monument and public setting visually clear without readable plaque text.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 16,
+      "file": "16.mp4",
+      "startTime": 60.39,
+      "endTime": 69.74,
+      "reason": "Formula la contradicción central: ambas cosas ocurrieron con la misma piedra.",
+      "chapter_id": "w1_chapter_1",
+      "visual_story": {
+        "chapter_id": "w1_chapter_1",
+        "chapter_theme": "En San Miguel Coatlinchan y Ciudad de México, México, en 1964, una placa oficial contrasta la donación del monolito con la noche de las campanas y la ocupación militar."
+      },
+      "visual_intent": "SHOT 1 Macro slider across another shallow-focused section of the bronze plaque, unreadable raised letters catching hard daylight. HARD CUT TO SHOT 2 Top-down drift over a closed door, boot marks, and an empty dawn street in Coatlinchan. HARD CUT TO SHOT 3 Image-to-video slow push into an authentic 1964 photograph of ref1.png on its transport platform. No fake archive, no text, no watermark. NEGATIVE: readable plaque, invented newspaper text, violence.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 17,
+      "file": "17.mp4",
+      "startTime": 69.74,
+      "endTime": 79.84,
+      "reason": "Abre la primera frase de la placa y revela la andesita prehispánica.",
+      "chapter_id": "w1_chapter_2",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "SHOT 1 Macro slider across grey andesite grain under neutral raking light, volcanic inclusions sharply readable. SHOT 2 Hard cut to a slow push toward a small anonymous craftsperson's hands shaping a generic stone surface in a pre-Hispanic material reconstruction, face out of frame. Photoreal documentary reconstruction, no invented deity imagery, no text. NEGATIVE: glowing glyphs, fantasy temple, static shot.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 18,
+      "file": "18.mp4",
+      "startTime": 79.84,
+      "endTime": 88.86,
+      "reason": "Convierte la altura de la piedra en una comparación con un edificio.",
+      "chapter_id": "w1_chapter_2",
+      "source": "real_photo",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "The real Tláloc of Reforma beside the Museo Nacional de Antropología, filmed from a low angle with pedestrians and nearby building façades providing clear scale. Include a separate contextual view of an ordinary two-storey-and-a-half residential building in the Texcoco area.",
+      "pass2_kind": "intent",
+      "real_meta": {
+        "archive": "brightdata",
+        "title": "Monolith of Tlaloc - Real life inspiration for Tlaloc's god power :  r/AgeofMythologyReddit",
+        "license": "web (без лицензионных метаданных)",
+        "author": "",
+        "page_url": "https://www.google.com/goto?url=CAESoQEBxCJF1_bHhcdm9jnffTQy1sKx8azXyDr4Xd5sLoaRnkHmq4kwfoHEn7aMKzzolzJCpPQdGZAxpJ96d8-7dIRS7s3GWyrF6ZkUbRa8xdsEOksjtCgAnlWkLsexqSMYLcvjT8PthRhvqicDogJVSxdP_4LK24_3A_9K5xEKCpOpJtlOYlRqPqznswF7qQXIiitfZzDo6mSfFReQrDkEOhhIDQ&gsessionid=I_Cj5YJbNt-Rc8_9bNRo1UtI6FnlR756J0myiaZ7Omt48oHqtXdXFw",
+        "credit_text": "Google Images (Bright Data)"
+      }
+    },
+    {
+      "id": 19,
+      "file": "19.mp4",
+      "startTime": 88.86,
+      "endTime": 97.95,
+      "reason": "Expone el peso excepcional del monolito y su escala continental.",
+      "chapter_id": "w1_chapter_2",
+      "source": "real_photo",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "The real Coatlinchan monolith at the Museo Nacional de Antropología fountain, shown in a wide view with people and traffic for scale. Documentary footage should establish it as one of the museum's monumental exterior sculptures.",
+      "pass2_kind": "intent",
+      "real_meta": {
+        "archive": "brightdata",
+        "title": "CDMX's National Museum of Anthropology is Among the Best in the World -  Yucatán MagazineYucatán Magazine",
+        "license": "web (без лицензионных метаданных)",
+        "author": "",
+        "page_url": "https://www.google.com/goto?url=CAESnAEBxCJF1_7uacyyhF4RznungC7s9ZVl9AwwQFXfmB4NuqXb4sLvI9c2mp22Zm27ECjJtgti0vFVNePzOqUps0AVLwCsaqEknLdvQfrz2MW-W9XDxpEtiW1x8y06H8-1xUs1wK0e2DnTgZkrVKryTcyhXF2SdswbbODN6sxP6c4B9B9RuHATwcW1NBu1kSGVB4v9Ege5UnKiJGvGhto&gsessionid=kl0-_EOhlInINkaTbvdM79NAQJdTrAjbAihvW6x3DLQcEr6VtqDluw",
+        "credit_text": "Google Images (Bright Data)"
+      }
+    },
+    {
+      "id": 20,
+      "file": "20.mp4",
+      "startTime": 97.95,
+      "endTime": 104.12,
+      "reason": "Devuelve el nombre local de Piedra de los Tecomates.",
+      "chapter_id": "w1_chapter_2",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "SHOT 1 Breathing drift across a rain-filled carved hollow on ref1.png lying in the Santa Clara ravine. SHOT 2 Hard cut to a macro slider over wet andesite edges where water trembles in the hollow. Colour reconstruction, material evidence only, no readable text, no watermark. NEGATIVE: invented carvings, glowing water, moving statue.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 21,
+      "file": "21.mp4",
+      "startTime": 104.12,
+      "endTime": 111.95,
+      "reason": "Muestra los doce huecos que se llenaban de lluvia como jícaras.",
+      "chapter_id": "w1_chapter_2",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "Locked-off frame as raindrops fill several carved hollows on ref1.png lying in the ravine, water rippling while scrub bends in the rain. Colour reconstruction, soft overcast light, no text. NEGATIVE: deity figure, glowing stone, fantasy rain effects.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 22,
+      "file": "22.mp4",
+      "startTime": 111.95,
+      "endTime": 118.16,
+      "reason": "Separa el agua de los huecos como señal de abundancia y medicina.",
+      "chapter_id": "w1_chapter_2",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "SHOT 1 Breathing drift across clear rainwater held in one stone hollow. SHOT 2 Hard cut to a lateral slider past villagers' hands cupping a little water without showing any face. Colour reconstruction, respectful everyday gesture, no text. NEGATIVE: miracle effects, glowing water, ritual spectacle.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 23,
+      "file": "23.mp4",
+      "startTime": 118.16,
+      "endTime": 123.91,
+      "reason": "Da un gesto visual propio al maíz depositado para pedir cosechas.",
+      "chapter_id": "w1_chapter_2",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "SHOT 1 Macro slider across maize kernels resting in a rain-filled hollow of ref1.png lying in the ravine. SHOT 2 Hard cut to a medium over-the-shoulder slide behind campesino hands placing the kernels carefully. Colour reconstruction, early spring daylight, no text. NEGATIVE: deity figure, staged ritual, glyphs, captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 24,
+      "file": "24.mp4",
+      "startTime": 123.91,
+      "endTime": 132.73,
+      "reason": "Introduce la tradición de las muchachas y la sirena del manantial.",
+      "chapter_id": "w1_chapter_2",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "SHOT 1 Walking-pace glide behind young women in plain 1964 village clothes carrying small clay toys down a path toward a spring, faces unseen. SHOT 2 Hard cut to a breathing drift across the spring water and toys placed near its edge. Colour reconstruction, daylight, LEGEND register conveyed only by restraint, no text. NEGATIVE: mermaid character, supernatural creature, child danger, fantasy.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 25,
+      "file": "25.mp4",
+      "startTime": 132.73,
+      "endTime": 139.48,
+      "reason": "Ubica físicamente la piedra acostada en la cañada de Santa Clara.",
+      "chapter_id": "w1_chapter_2",
+      "source": "real_photo",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "The Santa Clara ravine near San Miguel Coatlinchan, State of Mexico, with dry stony slopes, scrub, and the former location where the giant stone lay. Use footage that shows the ravine as a real local landscape rather than an invented archaeological set.",
+      "pass2_kind": "intent",
+      "real_meta": {
+        "archive": "brightdata",
+        "title": "The Story Of Tlaloc, The Aztec God Who Was Kidnapped - Cultura ColectivaCultura Colectiva",
+        "license": "web (без лицензионных метаданных)",
+        "author": "",
+        "page_url": "https://www.google.com/goto?url=CAEShAEBxCJF14JuJ7LMX_jJCeP5AnoZ4_vQgXU_oDg1VTb1vYAH8ZzocKyAgUzY4Qc-czWOBhHI-8I10QjiPKPGiadkR4wsVdlENnwOKQUtINznoQRmYX6zbAiXbS8do8g2VPAF4c0fXzl-OtFF3lhZUK4HiHxWZdDUxbJqd0eqkPl-9GOQUxk&gsessionid=ADzQi8C4pnd7-vQ-wBTuBsBK8nTj-GX-MQlNB5PGvxlm5kBxlu38QA",
+        "credit_text": "Google Images (Bright Data)"
+      }
+    },
+    {
+      "id": 26,
+      "file": "26.mp4",
+      "startTime": 139.48,
+      "endTime": 145.41,
+      "reason": "Reserva un registro ilustrado para la tradición de esconderla durante la Conquista.",
+      "chapter_id": "w1_chapter_2",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "Slow lateral slide across a hand-made pastel and coloured-pencil illustration on brown kraft paper: anonymous figures from behind carefully easing a huge stone down into a ravine, water suggested at the bottom, documented elements in solid lines and tradition in broken dotted lines. Visible paper fibres, one water-blue accent, no faces, no text, no deity figure, 16:9. NEGATIVE: photorealism, archive imitation, violence, labels, arrows, glyphs.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 27,
+      "file": "27.mp4",
+      "startTime": 145.41,
+      "endTime": 154.82,
+      "reason": "Pasa de la memoria oral a los papeles del Museo Nacional y a una nueva pregunta.",
+      "chapter_id": "w1_chapter_2",
+      "source": "real_photo",
+      "visual_story": {
+        "chapter_id": "w1_chapter_2",
+        "chapter_theme": "En la cañada de Santa Clara de Coatlinchan, México, desde época prehispánica hasta el siglo XIX, se explica la piedra, sus huecos de agua y las tradiciones locales."
+      },
+      "visual_intent": "Archival material connected to the late nineteenth-century Museo Nacional and the Piedra de los Tecomates: museum paperwork, catalogue context, or an authenticated historical image of the stone. No fabricated documents or readable reconstructed writing.",
+      "pass2_kind": "intent",
+      "real_meta": {
+        "archive": "yandex",
+        "title": "Piedra de los Tecomates Museo Nacional Mexico late nineteenth century",
+        "license": "web (без лицензионных метаданных)",
+        "author": "",
+        "page_url": "https://yandex.ru/images/",
+        "credit_text": "Yandex"
+      }
+    },
+    {
+      "id": 28,
+      "file": "28.mp4",
+      "startTime": 154.82,
+      "endTime": 160.45,
+      "reason": "Presenta a Alfredo Chavero como el primero que le puso nombre.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "A verified archival portrait or publication image of Mexican historian Alfredo Chavero from the late nineteenth century, presented as a real historical source. If motion is used, only a gentle push into the authentic photograph.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 29,
+      "file": "29.mp4",
+      "startTime": 160.45,
+      "endTime": 170.01,
+      "reason": "Expone la lectura de Chavero: Chalchiuhtlicue y el agua que corre.",
+      "chapter_id": "w1_chapter_3",
+      "source": "real_photo",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "A genuine nineteenth-century illustration, publication page, or archival image associated with Alfredo Chavero's identification of the Coatlinchan monolith as Chalchiuhtlicue. The historical source must be authentic; avoid invented goddess imagery.",
+      "pass2_kind": "intent",
+      "real_meta": {
+        "archive": "wikidata",
+        "title": "File:Alfredo Chavero.jpg",
+        "license": "Public domain",
+        "author": "Unknown author Unknown author",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Alfredo_Chavero.jpg",
+        "credit_text": "Wikidata / Wikimedia",
+        "archive_asset": {
+          "schema_version": 1,
+          "provider": "wikidata",
+          "item_id": "Q2408299:81277838",
+          "title": "File:Alfredo Chavero.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Alfredo_Chavero.jpg",
+          "media_type": "photo",
+          "variants": [
+            {
+              "file_id": "File:Alfredo Chavero.jpg",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Alfredo_Chavero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "mime": "image/jpeg",
+              "bytes": null,
+              "width": 1920,
+              "height": 1920,
+              "duration_sec": null,
+              "checksum_md5": "",
+              "revision_id": "2019-08-12T19:50:52Z"
+            }
+          ],
+          "description": "Mexican politician, archaeologist and playwright (1841–1906); Writer Alfredo Chavero, lithography from the book The prominent men of Mexico, 1888.",
+          "author": "Unknown author Unknown author",
+          "license_name": "Public domain",
+          "license_url": "",
+          "depicted_date": "2019-08-12 08:46:36",
+          "publication_date": "",
+          "revision_id": "2019-08-12T19:50:52Z",
+          "entities": [
+            "Q2408299"
+          ],
+          "raw": {
+            "credit": "Paz, Ireneo, (1836-1924), The prominent men of Mexico, México, 1888, 488 pages.",
+            "metadata_date_unverified": true,
+            "entity_context_unverified": true
+          }
+        }
+      }
+    },
+    {
+      "id": 30,
+      "file": "30.mp4",
+      "startTime": 170.01,
+      "endTime": 181.64,
+      "reason": "Relaciona a José María Velasco con el dibujo que difundió la piedra.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "The authentic José María Velasco drawing of the Coatlinchan stone as published in the nineteenth century, ideally shown as a complete archival page or museum-held reproduction. The drawing itself is the subject, not a recreated painting studio.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 31,
+      "file": "31.mp4",
+      "startTime": 181.64,
+      "endTime": 190.65,
+      "reason": "Introduce a Leopoldo Batres y su excavación alrededor de la figura.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "A real archival image of Leopoldo Batres or documented early archaeological work around the Coatlinchan monolith in 1903. Show verifiable historical excavation context, not a staged modern reenactment.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 32,
+      "file": "32.mp4",
+      "startTime": 190.65,
+      "endTime": 200.91,
+      "reason": "Separa el hallazgo arqueológico de piso, huesos y juguetes de barro.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "SHOT 1 Top-down drift over a padded tray holding several generic small clay toys under neutral collection light. SHOT 2 Hard cut to a slow push along a compacted earth floor edge in an anonymous early-excavation reconstruction. No human remains shown, no text, no watermark. NEGATIVE: bones, skulls, sacrifice, child remains, readable tags.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 33,
+      "file": "33.mp4",
+      "startTime": 200.91,
+      "endTime": 211.99,
+      "reason": "Explica cómo Batres convirtió esos hallazgos en una identificación con Tláloc.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "Authentic archival material associated with Leopoldo Batres's 1903 interpretation of the Coatlinchan monument, such as a historical photograph, publication, or documented image of the stone. Do not depict sacrifice or invent a rain-god figure.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 34,
+      "file": "34.mp4",
+      "startTime": 211.99,
+      "endTime": 220.25,
+      "reason": "Visualiza la disputa escrita de Batres contra Chavero y Velasco.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "A real historical portrait or publication associated with Leopoldo Batres's dispute with Alfredo Chavero and José María Velasco. The frame should visibly read as archival source material, with no fabricated readable pages.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 35,
+      "file": "35.mp4",
+      "startTime": 220.25,
+      "endTime": 229.95,
+      "reason": "Aísla el desacuerdo de medidas entre los dos especialistas.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "Slow lateral slide across a hand-made pastel and coloured-pencil illustration on brown kraft paper: two calm outlines of the same colossal standing figure side by side, one visibly slimmer and one broader, with a water-blue accent in the hollows. No rulers, numbers, labels, arrows, faces, or deity details; 16:9. NEGATIVE: photorealism, diagram labels, glyphs, glowing effects.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 36,
+      "file": "36.mp4",
+      "startTime": 229.95,
+      "endTime": 239.0,
+      "reason": "Continúa el contraste con las medidas distintas dadas por Batres.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "SHOT 1 Breathing drift across a second drawn outline of the colossal figure on brown kraft paper, noticeably wider and thicker than the first. SHOT 2 Hard cut to a macro slide across chalky coloured-pencil edges where the two outlines differ. Hand-made illustration, no text, no numbers, no arrows. NEGATIVE: infographic, ruler, labels, deity figure.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 37,
+      "file": "37.mp4",
+      "startTime": 239.0,
+      "endTime": 250.3,
+      "reason": "Muestra que tampoco coincidían en la época ni en el objeto de las manos.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "SHOT 1 Slow push into an authentic archival portrait of Alfredo Chavero. SHOT 2 Hard cut to an image-to-video slow push into an authentic archival portrait of Leopoldo Batres. SHOT 3 Hard cut to a close breathing drift over ref1.png's worn destroyed hands. No invented faces, no text, no watermark. NEGATIVE: fake archive, restored hands, generated deity.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 38,
+      "file": "38.mp4",
+      "startTime": 250.3,
+      "endTime": 261.92,
+      "reason": "Cierra la objeción de Batres sobre unas manos destruidas y una discusión abierta.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "SHOT 1 Macro slider across the damaged hand area of ref1.png in neutral documentary light. SHOT 2 Hard cut to a pull-back reveal of museum visitors looking upward from the fountain edge, their faces turned away from camera. The evidence remains still; no invented object in its hands, no text. NEGATIVE: restored carving, glyphs, animated statue.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 39,
+      "file": "39.mp4",
+      "startTime": 261.92,
+      "endTime": 269.37,
+      "reason": "Introduce la revisión posterior de Eduardo Matos y la comparación omitida con Teotihuacan.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "A genuine photograph of archaeologist Eduardo Matos Moctezuma in a professional archaeological or museum context, or authentic footage of him examining Mesoamerican material. Do not use an AI-generated likeness.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 40,
+      "file": "40.mp4",
+      "startTime": 269.37,
+      "endTime": 279.06,
+      "reason": "Introduce la revisión posterior de Eduardo Matos y la comparación omitida con Teotihuacan.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "The real Chalchiuhtlicue sculpture associated with Teotihuacan in its documented museum context, with an authenticated archival or present-day image of the piece. The footage should make comparison possible without inventing a second sculpture.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 41,
+      "file": "41.mp4",
+      "startTime": 279.06,
+      "endTime": 285.96,
+      "reason": "Fija el límite honesto: la deidad no puede identificarse con certeza.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "SHOT 1 Match-cut movement from a real museum photograph of the Teotihuacan Chalchiuhtlicue to ref1.png at the Reforma fountain, holding the same general framing. SHOT 2 Hard cut to a breathing drift across the real stone's ambiguous worn surface. Documentary realism, no deity animation, no labels, no text. NEGATIVE: certainty claim, glowing statue, invented iconography.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 42,
+      "file": "42.mp4",
+      "startTime": 285.96,
+      "endTime": 292.46,
+      "reason": "Contrapone el nombre urbano de Tláloc con la insistencia local en Chalchiuhtlicue.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "The real Tláloc of Reforma at the Museo Nacional de Antropología fountain, followed by everyday life in San Miguel Coatlinchan: an older resident seen from behind in the plaza. Show both places as real and separate, without inventing a named speaker.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 43,
+      "file": "43.mp4",
+      "startTime": 292.46,
+      "endTime": 300.72,
+      "reason": "Presenta al museo recuperando la comparación que Matos echaba de menos.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "The Museo Nacional de Antropología's public interpretive display or verified official material about the Coatlinchan monolith, photographed so that the institutional context is clear while small text remains unreadable. No fabricated museum signage.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 44,
+      "file": "44.mp4",
+      "startTime": 300.72,
+      "endTime": 308.257,
+      "reason": "Vincula la Chalchiuhtlicue de Teotihuacan con la misma andesita y estética.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "The real Teotihuacan Chalchiuhtlicue sculpture and the Pyramid of the Moon area in Teotihuacan, shown as separate authentic documentary views. The stone material and site context should be visible without any generated comparison overlays.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 45,
+      "file": "45.mp4",
+      "startTime": 308.257,
+      "endTime": 314.51,
+      "reason": "Vincula la Chalchiuhtlicue de Teotihuacan con la misma andesita y estética.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "Authentic museum or archaeological imagery showing the andesite surfaces and Teotihuacan-style context of the Coatlinchan monolith and Chalchiuhtlicue comparison. Avoid graphics, labels, or invented carved details.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 46,
+      "file": "46.mp4",
+      "startTime": 314.51,
+      "endTime": 325.73,
+      "reason": "Concluye el capítulo de identidad con la controversia vigente desde 1903.",
+      "chapter_id": "w1_chapter_3",
+      "visual_story": {
+        "chapter_id": "w1_chapter_3",
+        "chapter_theme": "En Coatlinchan, Teotihuacan y los museos mexicanos entre 1884 y el presente, arqueólogos y habitantes disputan si la figura representa a Tláloc o Chalchiuhtlicue."
+      },
+      "visual_intent": "A verifiable Museo Nacional de Antropología display, published official graphic, or real museum view that presents the unresolved identification of the Coatlinchan stone. Keep all display text too distant or soft to read; do not generate an infographic.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 47,
+      "file": "47.mp4",
+      "startTime": 325.73,
+      "endTime": 334.39,
+      "reason": "Abre la frase fue encontrado y rebate que la piedra estuviera perdida.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "SHOT 1 Macro slider across a shallow-focused bronze plaque phrase, letters unreadable. SHOT 2 Hard cut to walking-pace glide along the familiar ravine path as villagers pass it in ordinary daylight. Colour documentary reconstruction, no text, no watermark. NEGATIVE: readable plaque, lost-city fantasy, fake archive.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 48,
+      "file": "48.mp4",
+      "startTime": 334.39,
+      "endTime": 342.56,
+      "reason": "Contrasta el conocimiento de Coatlinchan con el deseo de la ciudad de llevársela.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "SHOT 1 Pull-back reveal from dusty footprints on the Santa Clara ravine path to the settled village above it. SHOT 2 Hard cut to an aerial drift over Mexico City traffic moving toward Chapultepec. Colour documentary realism, two distinct places, no text. NEGATIVE: maps, route lines, labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 49,
+      "file": "49.mp4",
+      "startTime": 342.56,
+      "endTime": 348.959,
+      "reason": "Presenta la expedición del Museo Nacional de 1882 y a José María Velasco.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "A real nineteenth-century archival image of a Museo Nacional expedition or documented historical view of Coatlinchan connected to the 1882 visit. Use authenticated archive only, not a staged expedition scene.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 50,
+      "file": "50.mp4",
+      "startTime": 348.959,
+      "endTime": 354.99,
+      "reason": "Presenta la expedición del Museo Nacional de 1882 y a José María Velasco.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "Genuine archival portraits or documented images of Gumersindo Mendoza and José María Velasco associated with the Museo Nacional expedition. The subjects must be real historical source material, not generated likenesses.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 51,
+      "file": "51.mp4",
+      "startTime": 354.99,
+      "endTime": 364.56,
+      "reason": "Cierra el primer intento de traslado con la propuesta de hacer una réplica.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "A real nineteenth-century archival drawing, museum record, or documented visual source showing the early proposal to reproduce rather than move the Coatlinchan monolith. No invented paperwork and no readable fabricated text.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 52,
+      "file": "52.mp4",
+      "startTime": 364.56,
+      "endTime": 375.4,
+      "reason": "Da al informe y al dibujo de Velasco el papel de primera difusión amplia.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "The authentic 1886 publication context for José María Velasco's drawing of the Piedra de los Tecomates, shown as a real archive page or museum reproduction. The historical illustration should remain visibly genuine.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 53,
+      "file": "53.mp4",
+      "startTime": 375.4,
+      "endTime": 386.0,
+      "reason": "Muestra cómo la piedra dejó de ser asunto de barranca y pasó a la capital.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "SHOT 1 Image-to-video slow push into Velasco's authentic drawing of the stone. SHOT 2 Hard cut to a pull-back reveal from the ravine's stone-strewn floor to Mexico City museum architecture in a separate present-day view. No fake printed text, no watermark. NEGATIVE: maps, captions, fabricated archive.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 54,
+      "file": "54.mp4",
+      "startTime": 386.0,
+      "endTime": 397.71,
+      "reason": "Recoge el nuevo intento de Riva Palacio y Batres por moverla.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "A real archival newspaper, historical photograph, or authenticated source related to Vicente Riva Palacio and Leopoldo Batres's 1889 effort to move the Coatlinchan stone. Do not fabricate readable headlines.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 55,
+      "file": "55.mp4",
+      "startTime": 397.71,
+      "endTime": 404.6,
+      "reason": "Explica que peso, caminos y el dictamen de Becerril hacían difícil pero posible el traslado.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "Authentic late nineteenth- or early twentieth-century footage or photographs of difficult rural roads and transport conditions in central Mexico, preferably relevant to the Texcoco region. The image should show physical road limitations, not a fictional convoy.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 56,
+      "file": "56.mp4",
+      "startTime": 404.6,
+      "endTime": 411.89,
+      "reason": "Explica que peso, caminos y el dictamen de Becerril hacían difícil pero posible el traslado.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "A verifiable archival portrait or documented cartographic work associated with Luis G. Becerril and his early twentieth-century visit to the Santa Clara ravine. Use genuine source imagery only.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 57,
+      "file": "57.mp4",
+      "startTime": 411.89,
+      "endTime": 420.71,
+      "reason": "Resume los sesenta años de espera por máquinas y decisión política.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "SHOT 1 Motion-control time-lapse slide across changing light on an empty ravine path, suggesting decades without showing dates. SHOT 2 Hard cut to a slow push toward dormant heavy-transport steel equipment parked beside a modern road. Documentary realism, no text, no watermark. NEGATIVE: maps, timeline graphics, invented archive.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 58,
+      "file": "58.mp4",
+      "startTime": 420.71,
+      "endTime": 432.01,
+      "reason": "Convierte la diferencia de peso con la pieza de Teotihuacan en una comparación física.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "The authentic Teotihuacan Chalchiuhtlicue in its museum context, filmed with a human scale anchor. Use a separate real view of the larger Coatlinchan monolith at Reforma; do not create a composite comparison.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 59,
+      "file": "59.mp4",
+      "startTime": 432.01,
+      "endTime": 438.936,
+      "reason": "Marca el salto tecnológico de los camiones y las carreteras pavimentadas.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "Documentary footage of a heavy stone transport challenge: a real historical photograph of nineteenth-century road conditions or authentic museum archive related to the monolith's transport difficulty. The frame should emphasize terrain and equipment, not invented drama.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 60,
+      "file": "60.mp4",
+      "startTime": 438.936,
+      "endTime": 445.8,
+      "reason": "Marca el salto tecnológico de los camiones y las carreteras pavimentadas.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "Authentic 1960s Mexican heavy transport machinery, tractor-trucks, or archival road construction related to the era of the Coatlinchan move. Use real period imagery whenever possible, with no fabricated logos or lettering.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 61,
+      "file": "61.mp4",
+      "startTime": 445.8,
+      "endTime": 455.35,
+      "reason": "Identifica al pueblo como el obstáculo que seguía en el camino.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "SHOT 1 Slow push toward an empty stretch of road between Coatlinchan and the larger highway landscape. SHOT 2 Hard cut to a reverse-angle slider behind villagers standing at the edge of the road, facing away toward distant traffic. Colour reconstruction, no faces held, no text. NEGATIVE: route map, officials as villains, captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 62,
+      "file": "62.mp4",
+      "startTime": 455.35,
+      "endTime": 462.065,
+      "reason": "Expone el principio legal mexicano que declaró nacionales los monumentos arqueológicos.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "A real Mexican legal or institutional setting connected to archaeological heritage protection: exterior of an appropriate government archive, court, or museum institution, or an authenticated historical law document too distant to read. Do not fabricate a legal page.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 63,
+      "file": "63.mp4",
+      "startTime": 462.065,
+      "endTime": 468.26,
+      "reason": "Expone el principio legal mexicano que declaró nacionales los monumentos arqueológicos.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "An authentic present-day Mexican heritage institution or legal archive associated with national archaeological monuments. Show a closed archival file or building exterior without readable legal text.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 64,
+      "file": "64.mp4",
+      "startTime": 468.26,
+      "endTime": 478.07,
+      "reason": "Distingue entre la propiedad estatal y el permiso para sacar la piedra.",
+      "chapter_id": "w1_chapter_4",
+      "visual_story": {
+        "chapter_id": "w1_chapter_4",
+        "chapter_theme": "En Coatlinchan y la capital de México entre 1882 y 1972, la piedra pasa de ser un referente local a un objetivo estatal condicionado por peso, caminos y ley."
+      },
+      "visual_intent": "SHOT 1 Top-down drift over a closed, unmarked legal folder in window light, a hand resting beside it. SHOT 2 Hard cut to a slow push along the ravine path toward the empty place where the stone once lay. Documentary reconstruction, no readable documents, no text. NEGATIVE: court drama, villain lighting, labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 65,
+      "file": "65.mp4",
+      "startTime": 478.07,
+      "endTime": 483.987,
+      "reason": "Abre la frase sobre Coatlinchan y sitúa al pueblo de 1964.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "The bronze plaque at the Tláloc fountain on Paseo de la Reforma, with a wider verifiable view of the monument's placement outside the Museo Nacional de Antropología. Do not rely on readable plaque text.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 66,
+      "file": "66.mp4",
+      "startTime": 483.987,
+      "endTime": 490.0,
+      "reason": "Abre la frase sobre Coatlinchan y sitúa al pueblo de 1964.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "Present-day documentary footage of San Miguel Coatlinchan, State of Mexico: rooftops, church tower, streets, and residents moving through the town. The view should establish it as a growing settlement in the Texcoco municipality.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 67,
+      "file": "67.mp4",
+      "startTime": 490.0,
+      "endTime": 499.08,
+      "reason": "Describe el camino de tierra que lo conectaba con la carretera México-Texcoco.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "A real road or street approach connecting San Miguel Coatlinchan to the Mexico–Texcoco highway area, ideally including ordinary local traffic and the surrounding valley. Avoid maps and route graphics.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 68,
+      "file": "68.mp4",
+      "startTime": 499.08,
+      "endTime": 506.71,
+      "reason": "Contrasta el pequeño pueblo de 1964 con el Coatlinchan actual de Texcoco.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "Aerial or elevated present-day documentary footage of San Miguel Coatlinchan, showing its expanded urban fabric, streets, church, and the Texcoco valley context. It should be a recognizable real settlement view.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 69,
+      "file": "69.mp4",
+      "startTime": 506.71,
+      "endTime": 515.052,
+      "reason": "Presenta la construcción del nuevo Museo Nacional de Antropología en Chapultepec.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "Authentic early-1960s archival footage or photographs of construction in Bosque de Chapultepec for Mexico City's Museo Nacional de Antropología. Show the real project, not a reconstructed presidential scene.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 70,
+      "file": "70.mp4",
+      "startTime": 515.052,
+      "endTime": 521.09,
+      "reason": "Presenta la construcción del nuevo Museo Nacional de Antropología en Chapultepec.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "A genuine archival photograph or film view of the Museo Nacional de Antropología under construction, associated with architect Pedro Ramírez Vázquez. The building and construction activity are the focus, not a generated portrait.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 71,
+      "file": "71.mp4",
+      "startTime": 521.09,
+      "endTime": 527.164,
+      "reason": "Explica por qué el museo buscaba una pieza visible desde lejos y señala su ubicación rural.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "Authentic archival or present-day wide footage of the Museo Nacional de Antropología exterior and its monumental public approach, showing why a large landmark sculpture would be visible from afar. Do not add text or imagined signage.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 72,
+      "file": "72.mp4",
+      "startTime": 527.164,
+      "endTime": 533.37,
+      "reason": "Explica por qué el museo buscaba una pieza visible desde lejos y señala su ubicación rural.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "A real view of the Coatlinchan monolith lying in the Santa Clara ravine from historical archive if available; otherwise a verifiable landscape view of the ravine and a separate real view of the monument at Reforma. Never fabricate archival imagery.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 73,
+      "file": "73.mp4",
+      "startTime": 533.37,
+      "endTime": 543.73,
+      "reason": "Separa el plan inicial de colocar la figura en el patio central de las negociaciones.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "Historical archival footage or photographs of the Museo Nacional de Antropología central patio during construction or shortly after opening, plus a real exterior view of the Tláloc fountain location. Keep locations separate and do not invent negotiation scenes.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 74,
+      "file": "74.mp4",
+      "startTime": 543.73,
+      "endTime": 550.096,
+      "reason": "Presenta a los dos vecinos que trataron con las autoridades federales.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "SHOT 1 Over-the-shoulder slide behind two anonymous 1960s villagers in palm sombreros walking toward a government building entrance, hats held at their sides. SHOT 2 Hard cut to a close drift over their hands resting on a closed folder. Colour reconstruction, no named faces, no readable document text. NEGATIVE: politician likeness, courtroom drama, captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 75,
+      "file": "75.mp4",
+      "startTime": 550.096,
+      "endTime": 556.47,
+      "reason": "Presenta a los dos vecinos que trataron con las autoridades federales.",
+      "chapter_id": "w1_chapter_5",
+      "visual_story": {
+        "chapter_id": "w1_chapter_5",
+        "chapter_theme": "En San Miguel Coatlinchan, Chapultepec y Ciudad de México a inicios de los años sesenta, el nuevo Museo Nacional de Antropología busca el monolito y abre negociaciones con el pueblo."
+      },
+      "visual_intent": "SHOT 1 Walking-pace glide behind two anonymous village men along a 1960s Coatlinchan dirt street toward the church atrium. SHOT 2 Hard cut to a rack-focus forward drift from their hats to the distant federal building façade. Colour reconstruction, no identifiable faces, no text. NEGATIVE: named portraits, readable signs, fake archive.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 76,
+      "file": "76.mp4",
+      "startTime": 556.47,
+      "endTime": 567.63,
+      "reason": "Abre la palabra central donaron y la asamblea que aprobó entregar la piedra.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Macro slider across a soft-focused bronze plaque section, unreadable. SHOT 2 Hard cut to a medium over-the-shoulder slide across a 1963 village assembly in the church atrium, backs and raised hands only. Colour reconstruction, daylight, no named faces, no text. NEGATIVE: readable acta, staged political speech, captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 77,
+      "file": "77.mp4",
+      "startTime": 567.63,
+      "endTime": 577.99,
+      "reason": "Enumera las obras materiales pedidas por el pueblo a cambio.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Low tracking beside masons laying blocks for a small school wall. SHOT 2 Hard cut to a slow push toward a hand pump beside a wellhead. SHOT 3 Hard cut to a breathing drift through an empty primary-school classroom with simple benches. Colour reconstruction, ordinary village infrastructure, no text. NEGATIVE: logos, readable school signs, poverty staging.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 78,
+      "file": "78.mp4",
+      "startTime": 577.99,
+      "endTime": 584.322,
+      "reason": "Da al acta y a Pedro García el argumento de que lo firmado debía cumplirse.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "A real archival photograph of Pedro García if available, or documentary footage of an anonymous Mexican industrial worker commuting in 1960s Mexico City. Do not create a likeness of Pedro García or fabricate an interview.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 79,
+      "file": "79.mp4",
+      "startTime": 584.322,
+      "endTime": 591.85,
+      "reason": "Da al acta y a Pedro García el argumento de que lo firmado debía cumplirse.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "Authentic footage or a real photograph of Pedro García in later life if available, presented as archival source material. If no verified image exists, use a real Mexican newspaper-reading or working-class context without implying it is him.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 80,
+      "file": "80.mp4",
+      "startTime": 591.85,
+      "endTime": 603.29,
+      "reason": "Introduce la voz contraria de Salvador Suárez y su rechazo al trueque.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "A verified photograph or interview footage of Salvador Suárez, chronicler of Coatlinchan, if available. Otherwise show a real present-day Coatlinchan archival or civic setting without assigning an invented face to Salvador Suárez.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 81,
+      "file": "81.mp4",
+      "startTime": 603.29,
+      "endTime": 612.19,
+      "reason": "Formula que escuela, camino y salud eran obligaciones públicas, no precio de una piedra.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Slow dolly push across an empty primary-school classroom in San Miguel Coatlinchan, 1964, light falling on plain wooden desks. HARD CUT TO SHOT 2 Lateral slider past a hand-operated water pump beside a small roadside consultation room and a newly paved junction, showing basic public works rather than a gift. Colour reconstruction, anonymous people only, natural daylight, no readable text, no captions, no fake archival grain.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 82,
+      "file": "82.mp4",
+      "startTime": 612.19,
+      "endTime": 618.54,
+      "reason": "Cierra el contraste de voces con la persistencia del dolor.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Breathing drift across a closed, unreadable folder on a sunlit table in the church atrium. HARD CUT TO SHOT 2 Pull-back reveal from the empty folder to the dry ravine beyond Coatlinchan, creating space between paperwork and the place. Colour reconstruction, restrained documentary realism, no readable text, no labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 83,
+      "file": "83.mp4",
+      "startTime": 618.54,
+      "endTime": 629.36,
+      "reason": "Resume lo que la comunidad solicitó: agua, escuela, consultorio y camino.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Top-down drift over four separate objects on a plain table: a metal water-pump handle, a school notebook closed without text, a medicine basin, and a small sample of road gravel. HARD CUT TO SHOT 2 Walking-pace glide along a village road toward the whitewashed church. Natural colour, 1963 reconstruction, no readable writing or diagrams.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 84,
+      "file": "84.mp4",
+      "startTime": 629.36,
+      "endTime": 640.91,
+      "reason": "Convierte esas demandas básicas en la pregunta sobre por qué fue necesario el ejército.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Slow push through an empty school doorway toward sunlit desks. HARD CUT TO SHOT 2 Low tracking beside a quiet village road, ending on distant army boots at a corner without showing confrontation. Colour reconstruction, 1964, dignity and detective tone, no violence, no readable text.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 85,
+      "file": "85.mp4",
+      "startTime": 640.91,
+      "endTime": 649.57,
+      "reason": "Abre la segunda pregunta: si la piedra debía permanecer en la barranca o ir a la capital.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Crane rise from the dry cañada de Santa Clara toward the roofs and church tower of Coatlinchan. HARD CUT TO SHOT 2 Pull-back reveal from fountain spray at Paseo de la Reforma to the National Museum of Anthropology beyond traffic. Present-day real locations, bright daylight, no labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 86,
+      "file": "86.mp4",
+      "startTime": 649.57,
+      "endTime": 657.35,
+      "reason": "Marca el periodo entre el acuerdo de 1963 y el traslado de 1964 como la clave.",
+      "chapter_id": "w1_chapter_6",
+      "visual_story": {
+        "chapter_id": "w1_chapter_6",
+        "chapter_theme": "En Coatlinchan, México, entre mayo de 1963 y febrero de 1964, una asamblea acuerda obras públicas a cambio de la piedra mientras surgen dos interpretaciones irreconciliables."
+      },
+      "visual_intent": "SHOT 1 Match-cut movement from a raised hand in an anonymous 1963 church-atrium assembly to a heavy platform wheel rolling slowly through dust in 1964. Colour reconstruction, faces kept distant or from behind, no readable documents, no captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 87,
+      "file": "87.mp4",
+      "startTime": 657.35,
+      "endTime": 666.89,
+      "reason": "Explica que los retrasos cambiaron la opinión de una parte del pueblo.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Motion-control time-lapse slide across the same dry ravine over changing months: scrub shifts, light changes, and an idle steel lifting frame gathers dust around ref1.png lying on its back. Colour reconstruction, evidence remains still, no fake archive.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 88,
+      "file": "88.mp4",
+      "startTime": 666.89,
+      "endTime": 673.96,
+      "reason": "Da forma a la preocupación por perder visitantes, ingresos y lugar en el mapa.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Walking-pace glide past a modest roadside stall near the ravine as a few visitors approach on foot. HARD CUT TO SHOT 2 Macro slider across small coins and folded generic notes in a vendor's palm, then the hand closes. 1964 colour reconstruction, dignity not pity, no readable currency.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 89,
+      "file": "89.mp4",
+      "startTime": 673.96,
+      "endTime": 680.12,
+      "reason": "Da forma a la preocupación por perder visitantes, ingresos y lugar en el mapa.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Pull-back reveal from an empty footpath in the ravine to the small village spread beneath the Texcoco valley sky, with a lone visitor path fading into scrub. Natural midday colour, 1964 reconstruction, no text or labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 90,
+      "file": "90.mp4",
+      "startTime": 680.12,
+      "endTime": 690.29,
+      "reason": "Introduce la llegada de camiones, grúas y la estructura de acero en la cañada.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of heavy trucks, cranes, steel beams and the Coatlinchan monolith in the cañada de Santa Clara. The lifting equipment is being assembled around the stone before its removal.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 91,
+      "file": "91.mp4",
+      "startTime": 690.29,
+      "endTime": 700.2,
+      "reason": "Completa la maniobra técnica con cables, plataforma y el ingeniero responsable.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the Coatlinchan monolith secured by thick lifting cables and a steel frame beside a heavy transport platform. Engineer Enrique del Valle Prieto may appear only if authentic footage identifies him.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 92,
+      "file": "92.mp4",
+      "startTime": 700.2,
+      "endTime": 711.62,
+      "reason": "Regresa a la noche de las campanas y a la intervención contra la estructura.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Tilt up the bell tower of San Miguel Coatlinchan at midnight as bells swing against a dark sky. HARD CUT TO SHOT 2 Over-the-shoulder slide behind anonymous villagers carrying tools low on their shoulders and lanterns down the ravine path, faces unseen. Colour reconstruction, calm determined movement, no attack shown, no violence.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 93,
+      "file": "93.mp4",
+      "startTime": 711.62,
+      "endTime": 720.37,
+      "reason": "Muestra únicamente las consecuencias materiales: llantas, cristales y tanques alterados.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Low tracking along flat truck tyres sinking into dawn dust. HARD CUT TO SHOT 2 Tilt down a steel beam to frayed cut cable ends. HARD CUT TO SHOT 3 Slow push into an empty truck cab with broken glass on the seat. HARD CUT TO SHOT 4 Macro slider over soil beside an open fuel cap. 1964 colour reconstruction, consequences only, no people, no readable lettering.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 94,
+      "file": "94.mp4",
+      "startTime": 720.37,
+      "endTime": 731.12,
+      "reason": "Identifica a los organizadores como tres hombres mayores sin dramatizar sus rostros.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Lateral slider along three anonymous older men's backs seated beneath the church arcade, palm hats in their hands, faces never shown. HARD CUT TO SHOT 2 Breathing drift over three sets of worn work boots on dusty stone. Colour reconstruction, no named likenesses, no captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 95,
+      "file": "95.mp4",
+      "startTime": 731.12,
+      "endTime": 742.83,
+      "reason": "Cuenta la salida del ingeniero en bicicleta al amanecer como fuga concreta.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Lamp-lit dolly past the exterior of a small village cantina before dawn, its doorway empty. HARD CUT TO SHOT 2 Low roadside tracking behind an anonymous man pedalling a simple bicycle away along a pale dirt road, his face never visible. 1964 colour reconstruction, no readable signs, no chase action.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 96,
+      "file": "96.mp4",
+      "startTime": 742.83,
+      "endTime": 749.49,
+      "reason": "Corta de la huida a la respuesta estatal: ocupación y toque de queda.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Final backward pull-away from the bicycle disappearing around a bend to truck headlights arriving on the village road at blue dawn. Colour reconstruction, restrained tension, no armed action, no text.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 97,
+      "file": "97.mp4",
+      "startTime": 749.49,
+      "endTime": 755.75,
+      "reason": "Corta de la huida a la respuesta estatal: ocupación y toque de queda.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Low tracking beside army boots stepping down from a truck into dust. HARD CUT TO SHOT 2 Locked-off frame as a soldier seen only from behind stands at a street corner while an ordinary woman crosses carrying a water bucket. 1964 colour reconstruction, no weapons aimed, no arrests, no violence.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 98,
+      "file": "98.mp4",
+      "startTime": 755.75,
+      "endTime": 765.22,
+      "reason": "Aísla la duración de la presencia militar y el silencio de la prensa capitalina.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 footage or photographs of Mexican Army personnel and military vehicles stationed in San Miguel Coatlinchan during the monolith operation. A contemporary Mexico City newspaper front page from 25 February 1964 may appear only if authentic and without requiring readable headlines.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 99,
+      "file": "99.mp4",
+      "startTime": 765.22,
+      "endTime": 774.45,
+      "reason": "Muestra que las obras prometidas comenzaron mientras las tropas seguían en las calles.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Low tracking beside anonymous masons laying concrete blocks for a small school wall while a distant soldier's back remains out of focus. HARD CUT TO SHOT 2 Rack focus with forward drift from a well bucket to a newly installed hand pump. Colour reconstruction, 1964, work and civic life, no text.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 100,
+      "file": "100.mp4",
+      "startTime": 774.45,
+      "endTime": 783.13,
+      "reason": "Distingue el centro de salud oficial del pequeño consultorio recordado por vecinos.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Breathing drift across a modest consultation room with a cot, enamel basin and a young medical worker seen only from behind. HARD CUT TO SHOT 2 Walking-pace glide along an unfinished dirt road beyond the clinic toward distant paving machinery. Colour reconstruction, 1964, no readable signs.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 101,
+      "file": "101.mp4",
+      "startTime": 783.13,
+      "endTime": 792.6,
+      "reason": "Vincula el cumplimiento del acuerdo con la imagen persistente de soldados.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Macro slider across a bronze plaque with raised letters kept entirely soft and illegible. HARD CUT TO SHOT 2 Top-down drift over boot prints crossing dust beside a closed village doorway. Natural colour, 1964 reconstruction, no captions or readable writing.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 102,
+      "file": "102.mp4",
+      "startTime": 792.6,
+      "endTime": 802.31,
+      "reason": "Aclara que donaron describe el acta, no lo ocurrido en febrero de 1964.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Breathing drift over a closed unreadable acta folder held by anonymous hands in the church atrium. HARD CUT TO SHOT 2 Lateral slider across the silent bell tower at night. Colour reconstruction, 1963 and 1964 separated by the cut, no labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 103,
+      "file": "103.mp4",
+      "startTime": 802.31,
+      "endTime": 811.51,
+      "reason": "Cierra la retirada del consentimiento y la decisión estatal de privilegiar el acta.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Over-the-shoulder slide behind lantern-bearing silhouettes walking toward the ravine at midnight, tools kept low and inactive. HARD CUT TO SHOT 2 Low tracking over flat tyres and loose cable ends at dawn. Colour reconstruction, consequences rather than conflict, no violence.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 104,
+      "file": "104.mp4",
+      "startTime": 811.51,
+      "endTime": 822.11,
+      "reason": "Abre una pausa editorial sobre las piezas que salen de su lugar y lo que dejan atrás.",
+      "chapter_id": "w1_chapter_7",
+      "visual_story": {
+        "chapter_id": "w1_chapter_7",
+        "chapter_theme": "En la cañada y las calles de Coatlinchan, México, en febrero de 1964, la resistencia nocturna contra el traslado es seguida por la presencia del ejército y obras prometidas."
+      },
+      "visual_intent": "SHOT 1 Locked-off frame in the San Miguel Coatlinchan church atrium today as pigeons cross the paving, families pass naturally, and a bicycle rolls through the background. Real present-day documentary footage, calm daylight, no signage or captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 105,
+      "file": "105.mp4",
+      "startTime": 822.11,
+      "endTime": 833.42,
+      "reason": "Retoma la placa con el adverbio generosamente y fecha el inicio del traslado.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "SHOT 1 Macro slider across a different shallow-focus section of the bronze plaque beside the Reforma fountain, letters never legible. HARD CUT TO SHOT 2 Tilt up the silent Coatlinchan bell tower at cool dawn as distant engine smoke drifts beyond roofs. Colour reconstruction and real present context separated by cut, no text.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 106,
+      "file": "106.mp4",
+      "startTime": 833.42,
+      "endTime": 841.29,
+      "reason": "Presenta el monolito acostado sobre su plataforma de decenas de ruedas.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 16 April 1964 photograph or film of the Coatlinchan monolith lying on a long multi-wheel transport platform pulled by two tractor-trucks. The shot should clearly show the scale of the convoy.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 107,
+      "file": "107.mp4",
+      "startTime": 841.29,
+      "endTime": 849.96,
+      "reason": "Da un obstáculo visual propio a los árboles y casas que bloquearon el convoy.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the monolith convoy negotiating a narrow street in Coatlinchan, passing close to houses and trees. Include evidence of trees being cut or cleared only if visible in authentic material.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 108,
+      "file": "108.mp4",
+      "startTime": 849.96,
+      "endTime": 861.5,
+      "reason": "Separa el camino pavimentado y el rótulo documentado del vehículo.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the monolith convoy traveling on the newly paved road between Coatlinchan and Texcoco. The transport vehicle may show its authentic painted marking if the source image makes it visible.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 109,
+      "file": "109.mp4",
+      "startTime": 861.5,
+      "endTime": 869.99,
+      "reason": "Muestra el cruce de la acequia reforzada con vigas para soportar el peso.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the monolith transport crossing an acequia or drainage channel reinforced with timber beams. The platform, beams and engineering work should be visibly identifiable.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 110,
+      "file": "110.mp4",
+      "startTime": 869.99,
+      "endTime": 879.92,
+      "reason": "Devuelve la mirada al pueblo que ve partir la piedra desde suelo y azoteas.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of Coatlinchan residents watching the departing monolith convoy from rooftops, street level, or dusty roadside. Show the crowd and transport together without staging violence.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 111,
+      "file": "111.mp4",
+      "startTime": 879.92,
+      "endTime": 887.01,
+      "reason": "Reserva una imagen auténtica para Guadalupe Villarreal ante el convoy.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic 1964 photograph of Guadalupe Villarreal Galicia standing before the departing Coatlinchan monolith convoy. Preserve the original photograph and do not substitute an invented likeness.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 112,
+      "file": "112.mp4",
+      "startTime": 887.01,
+      "endTime": 898.66,
+      "reason": "Convierte el recuerdo de la piedra clara a lo lejos en el paso hacia la capital.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "SHOT 1 Slow lateral slide across a pastel-and-coloured-pencil illustration on brown kraft paper: a pale long shape on a distant night road, with an anonymous woman seen from behind on a rooftop, one water-blue accent. HARD CUT TO SHOT 2 Roadside tracking beside generic 1960s convoy lights moving toward Mexico City. Illustration clearly non-photographic, then colour reconstruction, no text.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 113,
+      "file": "113.mp4",
+      "startTime": 898.66,
+      "endTime": 908.76,
+      "reason": "Marca la anomalía de una tormenta de abril que inundó la ciudad.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical April 1964 footage or photographs of a heavy nighttime rainstorm flooding Mexico City streets. Rain, headlights, wet asphalt, and period vehicles should establish the unusual storm.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 114,
+      "file": "114.mp4",
+      "startTime": 908.76,
+      "endTime": 917.528,
+      "reason": "Sitúa la entrada nocturna por Reforma y la gente que salió de sus casas a verla.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 footage or photographs of the monolith convoy entering central Mexico City at night during the rainstorm. Engineer Alfonso Tovar should appear only if an authentic source identifies him.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 115,
+      "file": "115.mp4",
+      "startTime": 917.528,
+      "endTime": 924.87,
+      "reason": "Sitúa la entrada nocturna por Reforma y la gente que salió de sus casas a verla.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 footage or photographs of residents gathering outside homes along Avenida Juárez or Paseo de la Reforma at night to watch the monolith convoy pass. The transport platform and rain-soaked street should be visible.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 116,
+      "file": "116.mp4",
+      "startTime": 924.87,
+      "endTime": 931.516,
+      "reason": "Sigue el convoy por el Zócalo hasta la portada de Excélsior entre lluvia y vítores.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the Coatlinchan monolith convoy crossing the Zócalo at night, with the illuminated Palacio Nacional in the background. Preserve the original archival context.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 117,
+      "file": "117.mp4",
+      "startTime": 931.516,
+      "endTime": 939.93,
+      "reason": "Sigue el convoy por el Zócalo hasta la portada de Excélsior entre lluvia y vítores.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic Excélsior front page from April 1964 about the arrival of the Coatlinchan monolith, or archival newspaper display from that event. The image should be sourced as real print material rather than recreated.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 118,
+      "file": "118.mp4",
+      "startTime": 939.93,
+      "endTime": 946.66,
+      "reason": "Aísla cómo la lluvia se volvió parte de la leyenda del dios del agua.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "SHOT 1 Motion-control rain glide across wet Paseo de la Reforma at night, sodium street lamps reflected in asphalt and the fountain heard offscreen. HARD CUT TO SHOT 2 Slow lateral slide across a kraft-paper illustration of rainwater gathering in twelve hollow circles, with no deity figure. Present-day city realism and stylised legend register, no text.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 119,
+      "file": "119.mp4",
+      "startTime": 946.66,
+      "endTime": 958.19,
+      "reason": "Cierra el trayecto con la llegada de madrugada y la entrega oficial.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 17 April 1964 photograph or film of the monolith transport arriving at Chapultepec or the National Museum of Anthropology after the overnight journey. Include the platform and official arrival context if visible.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 120,
+      "file": "120.mp4",
+      "startTime": 958.19,
+      "endTime": 964.877,
+      "reason": "Presenta la disculpa de Salomón Romero Ramos ante funcionarios en la ceremonia.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the official Coatlinchan delegation at the monolith handover ceremony. Salomón Romero Ramos may appear only in authentic identified footage or photography.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 121,
+      "file": "121.mp4",
+      "startTime": 964.877,
+      "endTime": 971.44,
+      "reason": "Presenta la disculpa de Salomón Romero Ramos ante funcionarios en la ceremonia.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of Jaime Torres Bodet attending the official handover of the Coatlinchan monolith. Use only authentic archival material and show the ceremony context.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 122,
+      "file": "122.mp4",
+      "startTime": 971.44,
+      "endTime": 982.27,
+      "reason": "Separa la promesa de entrada libre al museo para todos los habitantes.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the official handover ceremony at the National Museum of Anthropology involving Coatlinchan residents and education officials. A museum entrance or ceremonial gathering is preferable to a recreated promise.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 123,
+      "file": "123.mp4",
+      "startTime": 982.27,
+      "endTime": 994.78,
+      "reason": "Enfrenta las campanas que quisieron impedir la salida con las disculpas posteriores.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "SHOT 1 Match-cut movement from the San Miguel bell tower at midnight, bells swinging above dark roofs, to anonymous delegation hats held quietly at a museum entrance before dawn. Colour reconstruction, faces unseen, no readable signs, no captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 124,
+      "file": "124.mp4",
+      "startTime": 994.78,
+      "endTime": 1001.439,
+      "reason": "Limita el sentido de generosamente a la ceremonia y muestra la versión de ciudad en la historieta.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Historical 1964 photograph or film of the official Coatlinchan monolith handover ceremony at Chapultepec, including the transport or assembled delegation. The archival image should convey the formal public occasion.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 125,
+      "file": "125.mp4",
+      "startTime": 1001.439,
+      "endTime": 1007.53,
+      "reason": "Limita el sentido de generosamente a la ceremonia y muestra la versión de ciudad en la historieta.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic 1964 Novaro comic cover or archival printed material about the Coatlinchan monolith transport. Show the real cover as an object or page without requiring readable small text.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 126,
+      "file": "126.mp4",
+      "startTime": 1007.53,
+      "endTime": 1018.04,
+      "reason": "Abre la memoria posterior con el libro conmemorativo de la construcción del museo.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic 2004 commemorative book or archival photographs documenting construction of the National Museum of Anthropology and the monolith transport. Show real pages, cover, or exhibition material without staged readable text.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 127,
+      "file": "127.mp4",
+      "startTime": 1018.04,
+      "endTime": 1029.43,
+      "reason": "Introduce a Sandra Rozental y su estudio detallado del traslado.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic archival photographs from Pedro Ramírez Vázquez's National Museum of Anthropology construction archive, especially images of the Coatlinchan monolith transport. Sandra Rozental may appear only in authentic footage or photographs if available.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 128,
+      "file": "128.mp4",
+      "startTime": 1029.43,
+      "endTime": 1038.81,
+      "reason": "Explica que el archivo ordena las fotos como proeza de ingeniería culminante.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "VISUAL INTENT: Archival sequence or photographic display showing the Coatlinchan monolith transport from engineering preparation to its upright placement outside the National Museum of Anthropology. The original images should make the engineering emphasis visible.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 129,
+      "file": "129.mp4",
+      "startTime": 1038.81,
+      "endTime": 1045.55,
+      "reason": "Devuelve a los márgenes del relato las llantas ponchadas y los soldados.",
+      "chapter_id": "w1_chapter_8",
+      "visual_story": {
+        "chapter_id": "w1_chapter_8",
+        "chapter_theme": "Desde Coatlinchan hasta Ciudad de México, México, el 16 y 17 de abril de 1964, el convoy traslada el monolito bajo lluvia y transforma la protesta en ceremonia oficial."
+      },
+      "visual_intent": "SHOT 1 Pull-back reveal from a neatly arranged archival-photo display to an empty dusty truck tyre beside the ravine in a colour reconstruction. HARD CUT TO SHOT 2 Low tracking past a soldier's back at a village corner, kept distant and nonviolent. No readable photographs, no captions, no fake archive.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 130,
+      "file": "130.mp4",
+      "startTime": 1045.55,
+      "endTime": 1054.61,
+      "reason": "Abre la última frase de la placa y revela que la piedra no quedó dentro del museo.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Present-day footage or authentic photography of the bronze plaque and the exterior fountain location of the Coatlinchan monolith outside the National Museum of Anthropology. The museum façade and outdoor setting should make clear that the stone is not inside.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 131,
+      "file": "131.mp4",
+      "startTime": 1054.61,
+      "endTime": 1065.92,
+      "reason": "Muestra el cambio de plan: la figura erguida sobre una fuente en Reforma.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Present-day footage or historical photos of the Coatlinchan monolith standing upright on its fountain outside the National Museum of Anthropology, between Paseo de la Reforma and Avenida Grutas. Show the real outdoor location and surrounding traffic.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 132,
+      "file": "132.mp4",
+      "startTime": 1065.92,
+      "endTime": 1075.15,
+      "reason": "Explica que desde la inauguración el monolito funciona como emblema visible del museo.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Present-day exterior footage of the National Museum of Anthropology entrance and the upright Coatlinchan monolith as its recognizable outdoor landmark. Include real visitors at a natural distance.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 133,
+      "file": "133.mp4",
+      "startTime": 1075.15,
+      "endTime": 1085.42,
+      "reason": "Contrapone el emblema urbano con la promesa de una réplica para Coatlinchan.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "SHOT 1 Reverse-angle lateral slider behind museum visitors looking upward toward ref1.png beyond fountain spray. HARD CUT TO SHOT 2 Pull-back reveal from an empty concrete plinth in Coatlinchan's plaza to the village church tower. Present-day real locations, bright daylight, no readable signage.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 134,
+      "file": "134.mp4",
+      "startTime": 1085.42,
+      "endTime": 1095.61,
+      "reason": "Aclara que la réplica prometida no llegó en los años sesenta.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "SHOT 1 Image-to-video slow push into the authentic 1886 Velasco drawing if supplied, preserving the actual paper. HARD CUT TO SHOT 2 Breathing drift across an empty 1960s village plaza where the promised copy has not arrived. Archive and colour reconstruction clearly separated, no readable text.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 135,
+      "file": "135.mp4",
+      "startTime": 1095.61,
+      "endTime": 1104.04,
+      "reason": "Muestra las réplicas que el Estado sí colocó en proyectos hidráulicos.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic photographs of concrete replicas of the Coatlinchan figure installed at Mexican hydraulic infrastructure projects during the twentieth century. The replica and its public-works setting should be visibly identifiable.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 136,
+      "file": "136.mp4",
+      "startTime": 1104.04,
+      "endTime": 1112.951,
+      "reason": "Presenta el documental La piedra ausente y sus proyecciones gratuitas en la explanada.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic footage or photographs of Sandra Rozental and Jesse Lerner working with residents of Coatlinchan, or archival promotional material for their documentary La piedra ausente. Use only real identified material.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 137,
+      "file": "137.mp4",
+      "startTime": 1112.951,
+      "endTime": 1119.21,
+      "reason": "Presenta el documental La piedra ausente y sus proyecciones gratuitas en la explanada.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic footage or photographs of an outdoor community screening of La piedra ausente in the Coatlinchan esplanade, with residents seated before a projection screen at night. The documentary image on screen need not be readable.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 138,
+      "file": "138.mp4",
+      "startTime": 1119.21,
+      "endTime": 1125.853,
+      "reason": "Da al libro de 2026 el giro explícito hacia las secuelas del robo de Estado.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic February 2026 photograph or video of Sandra Rozental's English-language book La piedra ausente, el patrimonio mexicano y las secuelas del robo de estado. Show the real physical book or a verified public presentation.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 139,
+      "file": "139.mp4",
+      "startTime": 1125.853,
+      "endTime": 1132.12,
+      "reason": "Da al libro de 2026 el giro explícito hacia las secuelas del robo de Estado.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Close authentic photograph of Sandra Rozental's 2026 book cover, keeping the physical book and its published title verifiable. Do not recreate the cover or invent typography.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 140,
+      "file": "140.mp4",
+      "startTime": 1132.12,
+      "endTime": 1140.384,
+      "reason": "Expone la fotografía con la maestra borrada como construcción de memoria oficial.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic photographs or footage connected to the 2009 forty-fifth anniversary commemoration of the Coatlinchan monolith transfer, including the displayed archival crowd photograph if available. The material should be real exhibition or documentation footage.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 141,
+      "file": "141.mp4",
+      "startTime": 1140.384,
+      "endTime": 1148.08,
+      "reason": "Expone la fotografía con la maestra borrada como construcción de memoria oficial.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic side-by-side documentation of the 1964 convoy photograph with Guadalupe Villarreal Galicia present and the 2009 altered version in which she was removed, only if both real images are licensed and available. Otherwise show the authentic exhibition context without fabricating either image.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 142,
+      "file": "142.mp4",
+      "startTime": 1148.08,
+      "endTime": 1156.98,
+      "reason": "Devuelve a Guadalupe Villarreal su rechazo y su propio libro de historia.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic photograph or footage of Guadalupe Villarreal Galicia, or her real 2014 book about Coatlinchan's history. Preserve her real likeness and real publication materials; do not recreate either.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 143,
+      "file": "143.mp4",
+      "startTime": 1156.98,
+      "endTime": 1168.91,
+      "reason": "Presenta su versión: Chalchiuhtlicue fue llevada y Tláloc sigue en la montaña.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "SHOT 1 Crane rise over the mountain behind Coatlinchan in pale morning haze. HARD CUT TO SHOT 2 Breathing drift over the real fountain water falling around ref1.png at Reforma, withholding any divine identification. Present-day real locations, debate tone, no deity imagery, no labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 144,
+      "file": "144.mp4",
+      "startTime": 1168.91,
+      "endTime": 1180.91,
+      "reason": "Continúa los reclamos de devolución mediante la misa de rogación por lluvia.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic 2014 Holy Week rogation mass in Coatlinchan, with residents gathered at the church or plaza carrying candles or participating in the rain petition. The scene should remain a real community ceremony, not a staged ritual.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 145,
+      "file": "145.mp4",
+      "startTime": 1180.91,
+      "endTime": 1189.06,
+      "reason": "Cierra el contraste entre la ceremonia comunitaria y la piedra que permanece en Reforma.",
+      "chapter_id": "w1_chapter_9",
+      "visual_story": {
+        "chapter_id": "w1_chapter_9",
+        "chapter_theme": "En Paseo de la Reforma y Coatlinchan, México, desde 1964 hasta 2014, la piedra se vuelve emblema urbano mientras el pueblo reclama memoria, réplica y devolución."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic 2014 footage or photographs of Coatlinchan residents during the rogation mass requesting return of the original monolith, paired if possible with present-day footage of the real stone remaining at Reforma. Use verifiable real material only.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 146,
+      "file": "146.mp4",
+      "startTime": 1189.06,
+      "endTime": 1198.61,
+      "reason": "Abre la pregunta final sobre quién decide, anclándola en la propiedad legal de la nación.",
+      "chapter_id": "w1_chapter_10",
+      "visual_story": {
+        "chapter_id": "w1_chapter_10",
+        "chapter_theme": "En Coatlinchan y Ciudad de México, México, entre 1964 y el presente, la ley, la memoria comunitaria y la ausencia de la piedra abren la pregunta final sobre quién decide."
+      },
+      "visual_intent": "VISUAL INTENT: Present-day exterior of a Mexican cultural heritage institution, court, or government archive connected to archaeological monument law, with a closed legal volume or archival file visible but unreadable. The image should be factual and institutional rather than staged.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 147,
+      "file": "147.mp4",
+      "startTime": 1198.61,
+      "endTime": 1205.19,
+      "reason": "Presenta al presidente de 1964 y su deseo de crear un museo como el primer poder que decidió el destino de la piedra.",
+      "chapter_id": "w2_chapter_1",
+      "visual_story": {
+        "chapter_id": "w2_chapter_1",
+        "chapter_theme": "En Coatlinchan, Estado de México, en 1964, la decisión de trasladar la piedra se resume en las voluntades del presidente, el arquitecto, la asamblea y el batallón."
+      },
+      "visual_intent": "SHOT 1 Image-to-video slow push into an authentic photograph of President Adolfo López Mateos if supplied. HARD CUT TO SHOT 2 Pull-back reveal from the real National Museum of Anthropology façade under construction in archival photography. Authentic images only, no generated likenesses.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 148,
+      "file": "148.mp4",
+      "startTime": 1205.19,
+      "endTime": 1213.53,
+      "reason": "Separa las fuerzas restantes de la decisión: el arquitecto, la asamblea que pidió escuela y el batallón que permaneció un mes.",
+      "chapter_id": "w2_chapter_1",
+      "visual_story": {
+        "chapter_id": "w2_chapter_1",
+        "chapter_theme": "En Coatlinchan, Estado de México, en 1964, la decisión de trasladar la piedra se resume en las voluntades del presidente, el arquitecto, la asamblea y el batallón."
+      },
+      "visual_intent": "SHOT 1 Image-to-video slow push into an authentic photograph of Pedro Ramírez Vázquez if supplied. HARD CUT TO SHOT 2 Over-the-shoulder slide behind an anonymous 1963 village assembly raising hands in the church atrium. HARD CUT TO SHOT 3 Low tracking past a military truck at a distant street corner. Archive and colour reconstruction separated by hard cuts, no generated named faces, no violence.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 149,
+      "file": "149.mp4",
+      "startTime": 1213.53,
+      "endTime": 1221.52,
+      "reason": "Cierra la acusación central sobre el pueblo silenciado en la placa e introduce al investigador David Lorente Fernández como nueva voz documental.",
+      "chapter_id": "w2_chapter_1",
+      "visual_story": {
+        "chapter_id": "w2_chapter_1",
+        "chapter_theme": "En Coatlinchan, Estado de México, en 1964, la decisión de trasladar la piedra se resume en las voluntades del presidente, el arquitecto, la asamblea y el batallón."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic footage or photographs of Coatlinchan residents discussing the monolith's removal, or real documentary material involving anthropologist David Lorente Fernández discussing the case. Prioritize recognizable community setting and genuine participants.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 150,
+      "file": "150.mp4",
+      "startTime": 1221.52,
+      "endTime": 1228.32,
+      "reason": "Abre la lectura de Lorente con las obras federales ofrecidas a cambio, un bloque visualizable como promesa institucional.",
+      "chapter_id": "w2_chapter_2",
+      "visual_story": {
+        "chapter_id": "w2_chapter_2",
+        "chapter_theme": "En Coatlinchan y desde la interpretación del antropólogo David Lorente Fernández, se contraponen las obras prometidas por el Estado mexicano y la vivencia local del despojo."
+      },
+      "visual_intent": "SHOT 1 Breathing drift across a closed, unreadable folder resting beside a school desk and a clinic basin in daylight. Colour reconstruction, quiet institutional objects, no text or labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 151,
+      "file": "151.mp4",
+      "startTime": 1228.32,
+      "endTime": 1236.21,
+      "reason": "Agrupa la escuela, el centro de salud, la carretera y la réplica para mostrar el paquete concreto de compensaciones.",
+      "chapter_id": "w2_chapter_2",
+      "visual_story": {
+        "chapter_id": "w2_chapter_2",
+        "chapter_theme": "En Coatlinchan y desde la interpretación del antropólogo David Lorente Fernández, se contraponen las obras prometidas por el Estado mexicano y la vivencia local del despojo."
+      },
+      "visual_intent": "SHOT 1 Walking-pace glide along the paved road entering Coatlinchan toward the school and small clinic. HARD CUT TO SHOT 2 Slow push toward the empty ravine where the original stone once lay. Present-day real locations, daylight, no signage.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 152,
+      "file": "152.mp4",
+      "startTime": 1236.21,
+      "endTime": 1245.19,
+      "reason": "Contrapone el intercambio cumplido para el Estado con la pérdida que Coatlinchan sintió como despojo, rematando el contraste de perspectivas.",
+      "chapter_id": "w2_chapter_2",
+      "visual_story": {
+        "chapter_id": "w2_chapter_2",
+        "chapter_theme": "En Coatlinchan y desde la interpretación del antropólogo David Lorente Fernández, se contraponen las obras prometidas por el Estado mexicano y la vivencia local del despojo."
+      },
+      "visual_intent": "SHOT 1 Match-cut movement from a hand pump operating beside the village road to a single empty hand resting on the dry stone of the ravine. Present-day documentary realism, dignity, no poverty staging, no captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 153,
+      "file": "153.mp4",
+      "startTime": 1245.19,
+      "endTime": 1252.94,
+      "reason": "Pasa de la deuda pública reclamada por el pueblo al inicio, en 2005, del proyecto vecinal para una plaza de la réplica.",
+      "chapter_id": "w2_chapter_3",
+      "visual_story": {
+        "chapter_id": "w2_chapter_3",
+        "chapter_theme": "En Coatlinchan, Estado de México, entre 2005 y 2007, los vecinos obtienen una réplica de concreto, la consagran para la lluvia y levantan doce pequeñas réplicas en la entrada."
+      },
+      "visual_intent": "SHOT 1 Aerial drift over the 2005 Coatlinchan plaza construction area, workers laying paving stones around an empty central space. Colour reconstruction or real project footage if available, natural daylight, no readable construction signs.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 154,
+      "file": "154.mp4",
+      "startTime": 1252.94,
+      "endTime": 1260.6,
+      "reason": "Muestra a los vecinos que nunca aceptaron el traslado y abre la larga espera desde 2007, antes de revelar su resultado.",
+      "chapter_id": "w2_chapter_3",
+      "visual_story": {
+        "chapter_id": "w2_chapter_3",
+        "chapter_theme": "En Coatlinchan, Estado de México, entre 2005 y 2007, los vecinos obtienen una réplica de concreto, la consagran para la lluvia y levantan doce pequeñas réplicas en la entrada."
+      },
+      "visual_intent": "VISUAL INTENT: Authentic photographs or footage of the Coatlinchan plaza project begun in 2005 at the request of residents opposed to the original removal. Show construction or community planning around the plaza if verifiable.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 155,
+      "file": "155.mp4",
+      "startTime": 1260.6,
+      "endTime": 1267.24,
+      "reason": "Resuelve la espera con la llegada de la réplica más de cuarenta años después y precisa su material de concreto colado.",
+      "chapter_id": "w2_chapter_3",
+      "visual_story": {
+        "chapter_id": "w2_chapter_3",
+        "chapter_theme": "En Coatlinchan, Estado de México, entre 2005 y 2007, los vecinos obtienen una réplica de concreto, la consagran para la lluvia y levantan doce pequeñas réplicas en la entrada."
+      },
+      "visual_intent": "SHOT 1 Walking-pace glide across the main plaza of San Miguel Coatlinchan toward the grey cast-concrete replica at its centre, with families passing naturally. Present-day real footage, no original stone, no readable signs.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 156,
+      "file": "156.mp4",
+      "startTime": 1267.24,
+      "endTime": 1273.65,
+      "reason": "Sitúa la réplica en la plaza principal y muestra su consagración comunitaria como un acto distinto de la antigua extracción.",
+      "chapter_id": "w2_chapter_3",
+      "visual_story": {
+        "chapter_id": "w2_chapter_3",
+        "chapter_theme": "En Coatlinchan, Estado de México, entre 2005 y 2007, los vecinos obtienen una réplica de concreto, la consagran para la lluvia y levantan doce pequeñas réplicas en la entrada."
+      },
+      "visual_intent": "SHOT 1 Lateral slider along the base of the grey concrete replica as residents gather around it in ordinary clothes, seen from behind at respectful distance. HARD CUT TO SHOT 2 Breathing drift over hands placing flowers and a small bowl of water at its base without staging a ritual. Present-day documentary realism, no deity figure, no captions.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 157,
+      "file": "157.mp4",
+      "startTime": 1273.65,
+      "endTime": 1280.38,
+      "reason": "Aísla el poder atribuido a la piedra original —llamar a la lluvia— y conduce visualmente hacia la entrada del pueblo.",
+      "chapter_id": "w2_chapter_3",
+      "visual_story": {
+        "chapter_id": "w2_chapter_3",
+        "chapter_theme": "En Coatlinchan, Estado de México, entre 2005 y 2007, los vecinos obtienen una réplica de concreto, la consagran para la lluvia y levantan doce pequeñas réplicas en la entrada."
+      },
+      "visual_intent": "SHOT 1 Tilt up from rain-dark plaza paving to the grey concrete replica under gathering clouds, while ordinary families look toward the first drops. Present-day real footage, living community, no supernatural effect, no labels.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 158,
+      "file": "158.mp4",
+      "startTime": 1280.38,
+      "endTime": 1287.57,
+      "reason": "Presenta el monumento de bienvenida con doce pequeñas réplicas, una por cada hueco de la Piedra de los Tecomates.",
+      "chapter_id": "w2_chapter_3",
+      "visual_story": {
+        "chapter_id": "w2_chapter_3",
+        "chapter_theme": "En Coatlinchan, Estado de México, entre 2005 y 2007, los vecinos obtienen una réplica de concreto, la consagran para la lluvia y levantan doce pequeñas réplicas en la entrada."
+      },
+      "visual_intent": "VISUAL INTENT: Present-day footage or photographs of the Coatlinchan entrance monument with twelve small replicas representing the hollows of the Piedra de los Tecomates. Show the full roadside installation in its real setting.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 159,
+      "file": "159.mp4",
+      "startTime": 1287.57,
+      "endTime": 1295.39,
+      "reason": "Regresa a la Cañada de Santa Clara y a Guadalupe Villarreal contemplando un paisaje que, aunque permanece, ya no es el mismo.",
+      "chapter_id": "w2_chapter_4",
+      "visual_story": {
+        "chapter_id": "w2_chapter_4",
+        "chapter_theme": "En el Coatlinchan actual, Estado de México, la cañada transformada, la plaza y los documentos enfrentan la memoria del pueblo con el acta de 1963 y la placa de Reforma."
+      },
+      "visual_intent": "VISUAL INTENT: Present-day footage or photographs of the cañada de Santa Clara near Coatlinchan, showing the altered ravine landscape and newer houses around its edges. Use a real wide view that makes the environmental change visible.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 160,
+      "file": "160.mp4",
+      "startTime": 1295.39,
+      "endTime": 1307.55,
+      "reason": "La memoria de barrancas y ríos con agua todo el año concluye al contrastarse con las decenas de casas nuevas y la plaza actual.",
+      "chapter_id": "w2_chapter_4",
+      "visual_story": {
+        "chapter_id": "w2_chapter_4",
+        "chapter_theme": "En el Coatlinchan actual, Estado de México, la cañada transformada, la plaza y los documentos enfrentan la memoria del pueblo con el acta de 1963 y la placa de Reforma."
+      },
+      "visual_intent": "SHOT 1 Aerial drift over the dry cañada de Santa Clara toward new houses climbing its rim. HARD CUT TO SHOT 2 Walking-pace glide into the Coatlinchan plaza where the grey concrete replica stands among families and elders, rain clouds gathering above the church. Present-day real documentary footage, daylight and living place, no captions, no original monolith.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 161,
+      "file": "161.mp4",
+      "startTime": 1307.55,
+      "endTime": 1315.58,
+      "reason": "La figura de concreto ocupa el centro que nunca tuvo la piedra original y abre el balance final de la historia en dos documentos.",
+      "chapter_id": "w2_chapter_4",
+      "visual_story": {
+        "chapter_id": "w2_chapter_4",
+        "chapter_theme": "En el Coatlinchan actual, Estado de México, la cañada transformada, la plaza y los documentos enfrentan la memoria del pueblo con el acta de 1963 y la placa de Reforma."
+      },
+      "visual_intent": "San Miguel Coatlinchan main plaza today, State of Mexico: the grey concrete replica of the Coatlinchan monolith stands at the center of the plaza while local families and elders pass around it in ordinary contemporary clothes. A medium-wide real-footage view that clearly shows the replica’s central position within the town plaza.",
+      "pass2_kind": "prompt",
+      "prompt_from_intent": "model"
+    },
+    {
+      "id": 162,
+      "file": "162.mp4",
+      "startTime": 1315.58,
+      "endTime": 1324.5,
+      "reason": "Identifica el acta de mayo de 1963 y la placa de Reforma, luego los enfrenta con la noche ausente de ambos registros.",
+      "chapter_id": "w2_chapter_4",
+      "visual_story": {
+        "chapter_id": "w2_chapter_4",
+        "chapter_theme": "En el Coatlinchan actual, Estado de México, la cañada transformada, la plaza y los documentos enfrentan la memoria del pueblo con el acta de 1963 y la placa de Reforma."
+      },
+      "visual_intent": "SCENE SETUP A 7-second present-day documentary sequence linking two physical records without readable writing: a closed archival folder on a daylight desk, then the bronze plaque beside the fountain on Paseo de la Reforma. Natural institutional daylight, restrained colours, no people identifiable, the documents remain still, 16:9. SHOT 1 [00.00-00.03] Top-down drift over a closed worn folder as an anonymous hand rests briefly on its cover, revealing the weight of an official record. HARD CUT TO SHOT 2 [00.03-00.07] Macro slider across raised bronze plaque lettering in shallow soft focus, never legible, revealing a second official record beside moving fountain spray. Photorealistic investigative documentary realism, true material textures, visible camera movement, no generated text, no watermark. NEGATIVE PROMPT readable text, readable plaque, readable document, captions, labels, diagrams, fake archival grain, floating papers, supernatural glow, static shot, watermark.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 163,
+      "file": "163.mp4",
+      "startTime": 1324.5,
+      "endTime": 1331.08,
+      "reason": "Formula la elección final entre el acuerdo firmado por la asamblea y las campanas de febrero, cerrando la disyuntiva histórica.",
+      "chapter_id": "w2_chapter_4",
+      "visual_story": {
+        "chapter_id": "w2_chapter_4",
+        "chapter_theme": "En el Coatlinchan actual, Estado de México, la cañada transformada, la plaza y los documentos enfrentan la memoria del pueblo con el acta de 1963 y la placa de Reforma."
+      },
+      "visual_intent": "SCENE SETUP A 7-second reflective reconstruction in San Miguel Coatlinchan, February 1964, connecting an anonymous village assembly to the church bells without depicting conflict. Whitewashed church atrium and bell tower, natural night and lantern light, villagers only from behind, no readable documents, 16:9. SHOT 1 [00.00-00.03] Slow dolly push toward several anonymous raised hands seen from behind in the church atrium, lantern light catching rebozo stripes and palm hats. HARD CUT TO SHOT 2 [00.03-00.07] Tilt up from the quiet whitewashed church wall to bells swinging in the tower against the dark sky, their motion physically driven by their ropes. Photorealistic investigative documentary reconstruction, respectful collective portrayal, natural motivated light, true-to-material colour, visible camera movement, no generated text, no watermark. NEGATIVE PROMPT readable acta, readable signs, riot, fighting, raised weapons, soldiers, violence, black-and-white reconstruction, fake archival grain, captions, lower thirds, static shot, watermark.",
+      "pass2_kind": "prompt"
+    },
+    {
+      "id": 164,
+      "file": "164.mp4",
+      "startTime": 1331.08,
+      "endTime": 1336.87,
+      "reason": "Termina con la invitación a que Coatlinchan y Texcoco aporten la versión que se cuenta en cada casa, dejando la memoria en manos de la comunidad.",
+      "chapter_id": "w2_chapter_4",
+      "visual_story": {
+        "chapter_id": "w2_chapter_4",
+        "chapter_theme": "En el Coatlinchan actual, Estado de México, la cañada transformada, la plaza y los documentos enfrentan la memoria del pueblo con el acta de 1963 y la placa de Reforma."
+      },
+      "visual_intent": "SCENE SETUP A 12-second final in the main plaza of San Miguel Coatlinchan today, late afternoon beneath gathering rain clouds. A grey concrete replica stands at the centre; local families and elders in ordinary present-day clothes gather at a natural distance. Sound: plaza voices, a bicycle bell, the first rain drops, one distant church bell. The replica never moves, 16:9. SHOT 1 [00.00-00.04] Walking-pace glide across the plaza toward the grey concrete replica as families cross the foreground and children move naturally around the open square. HARD CUT TO SHOT 2 [00.04-00.12] Locked-off frame as the first drops of rain darken the concrete, families look upward, an elder opens an umbrella, and people remain together in the living plaza. Photorealistic investigative documentary footage, natural rain-dark stone and concrete colour, respectful present-day community, no generated text, no watermark. NEGATIVE PROMPT original andesite monolith, rain-god figure, glowing statue, readable signs, captions, title cards, lower thirds, artificial storm, sad posed faces, static frozen people, watermark.",
+      "pass2_kind": "prompt"
+    }
+  ]
+}

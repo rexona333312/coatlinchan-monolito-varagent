@@ -1,0 +1,112 @@
+{
+  "project": "Este_monolito_fue_encontrado_en_las_estribaciones_del_20261202_0001",
+  "generated_at": "2026-12-02T00:40:44",
+  "items": [
+    {
+      "clip_id": 5,
+      "media_type": "photo",
+      "source": "brightdata",
+      "title": "PDF) A Monolith on the Street | Academia.eduAcademia.edu",
+      "author": "",
+      "license": "web (без лицензионных метаданных)",
+      "page_url": "https://figures.academia-assets.com/93501271/figure_007.jpg",
+      "url": "https://figures.academia-assets.com/93501271/figure_007.jpg"
+    },
+    {
+      "clip_id": 6,
+      "media_type": "photo",
+      "source": "brightdata",
+      "title": "National Museum of Anthropology Tours - Book Now | ExpediaExpedia",
+      "author": "",
+      "license": "web (без лицензионных метаданных)",
+      "page_url": "https://images.trvl-media.com/place/501741/bef18c86-4a9f-460b-aea3-54c47599b54f.jpg",
+      "url": "https://images.trvl-media.com/place/501741/bef18c86-4a9f-460b-aea3-54c47599b54f.jpg"
+    },
+    {
+      "clip_id": 18,
+      "media_type": "photo",
+      "source": "brightdata",
+      "title": "Monolith of Tlaloc - Real life inspiration for Tlaloc's god power :  r/AgeofMythologyReddit",
+      "author": "",
+      "license": "web (без лицензионных метаданных)",
+      "page_url": "https://i.redd.it/o7tx61la40xg1.jpeg",
+      "url": "https://i.redd.it/o7tx61la40xg1.jpeg"
+    },
+    {
+      "clip_id": 19,
+      "media_type": "photo",
+      "source": "brightdata",
+      "title": "CDMX's National Museum of Anthropology is Among the Best in the World -  Yucatán MagazineYucatán Magazine",
+      "author": "",
+      "license": "web (без лицензионных метаданных)",
+      "page_url": "https://yucatanmagazine.com/wp-content/uploads/2024/01/MuseoNA-015.jpg",
+      "url": "https://yucatanmagazine.com/wp-content/uploads/2024/01/MuseoNA-015.jpg"
+    },
+    {
+      "clip_id": 25,
+      "media_type": "photo",
+      "source": "brightdata",
+      "title": "The Story Of Tlaloc, The Aztec God Who Was Kidnapped - Cultura ColectivaCultura Colectiva",
+      "author": "",
+      "license": "web (без лицензионных метаданных)",
+      "page_url": "https://i0.wp.com/culturacolectiva.com/wp-content/uploads/images/VQG3QJDXRRBFPMQ7XWTOPI4Q2Q.jpg?ssl=1",
+      "url": "https://i0.wp.com/culturacolectiva.com/wp-content/uploads/images/VQG3QJDXRRBFPMQ7XWTOPI4Q2Q.jpg?ssl=1"
+    },
+    {
+      "clip_id": 27,
+      "media_type": "photo",
+      "source": "yandex",
+      "title": "Piedra de los Tecomates Museo Nacional Mexico late nineteenth century",
+      "author": "",
+      "license": "web (без лицензионных метаданных)",
+      "page_url": "https://yandex.ru/images/",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Monolito_de_Coatlicue_(con_colores).JPG/960px-Monolito_de_Coatlicue_(con_colores).JPG"
+    },
+    {
+      "clip_id": 29,
+      "media_type": "photo",
+      "source": "wikidata",
+      "title": "File:Alfredo Chavero.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Alfredo_Chavero.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Alfredo_Chavero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "archive_asset": {
+        "schema_version": 1,
+        "provider": "wikidata",
+        "item_id": "Q2408299:81277838",
+        "title": "File:Alfredo Chavero.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Alfredo_Chavero.jpg",
+        "media_type": "photo",
+        "variants": [
+          {
+            "file_id": "File:Alfredo Chavero.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Alfredo_Chavero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "mime": "image/jpeg",
+            "bytes": null,
+            "width": 1920,
+            "height": 1920,
+            "duration_sec": null,
+            "checksum_md5": "",
+            "revision_id": "2019-08-12T19:50:52Z"
+          }
+        ],
+        "description": "Mexican politician, archaeologist and playwright (1841–1906); Writer Alfredo Chavero, lithography from the book The prominent men of Mexico, 1888.",
+        "author": "Unknown author Unknown author",
+        "license_name": "Public domain",
+        "license_url": "",
+        "depicted_date": "2019-08-12 08:46:36",
+        "publication_date": "",
+        "revision_id": "2019-08-12T19:50:52Z",
+        "entities": [
+          "Q2408299"
+        ],
+        "raw": {
+          "credit": "Paz, Ireneo, (1836-1924), The prominent men of Mexico, México, 1888, 488 pages.",
+          "metadata_date_unverified": true,
+          "entity_context_unverified": true
+        }
+      }
+    }
+  ]
+}

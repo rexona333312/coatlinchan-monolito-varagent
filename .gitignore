@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.log
+*.lock
+*_settings.json
+/output/
+/backups/
+/real_photo_cache/
+/_real_photo_work/
+/.inflight_ready_downloads/
